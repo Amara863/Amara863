@@ -1,0 +1,25 @@
+<svg width="850" height="230" viewBox="0 0 850 230" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="4" width="842" height="222" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+  <text x="35" y="42" font-family="Segoe UI, sans-serif" font-size="18" font-weight="bold" fill="#22d3ee">✦ Highlights &amp; Milestones</text>
+  <line x1="35" y1="56" x2="815" y2="56" stroke="#21262d" stroke-width="1" />
+
+  
+  <rect x="35" y="75" width="380" height="62" rx="10" fill="#161b22" stroke="#a855f7" stroke-opacity="0.6" />
+  <text x="55" y="102" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">Citi Ada Lovelace Hackathon</text>
+  <text x="55" y="122" font-family="Segoe UI, sans-serif" font-size="12" fill="#94a3b8">2nd Runner-Up • Built HunarSetu</text>
+
+  
+  <rect x="435" y="75" width="380" height="62" rx="10" fill="#161b22" stroke="#06b6d4" stroke-opacity="0.6" />
+  <text x="455" y="102" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">FlyRank ML Internship</text>
+  <text x="455" y="122" font-family="Segoe UI, sans-serif" font-size="12" fill="#94a3b8">AI Fluency Certified &amp; SERP Research</text>
+
+  
+  <rect x="35" y="150" width="380" height="62" rx="10" fill="#161b22" stroke="#06b6d4" stroke-opacity="0.6" />
+  <text x="55" y="177" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">TVS Credit E.P.I.C 8.0</text>
+  <text x="55" y="197" font-family="Segoe UI, sans-serif" font-size="12" fill="#94a3b8">National Semi-Finalist</text>
+
+  
+  <rect x="435" y="150" width="380" height="62" rx="10" fill="#161b22" stroke="#a855f7" stroke-opacity="0.6" />
+  <text x="455" y="177" font-family="Segoe UI, sans-serif" font-size="14" font-weight="bold" fill="#ffffff">HackerRank Problem Solving</text>
+  <text x="455" y="197" font-family="Segoe UI, sans-serif" font-size="12" fill="#94a3b8">5-Star Gold Badge • amara002btcse24</text>
+</svg>
